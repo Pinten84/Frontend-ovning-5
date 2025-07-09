@@ -1,34 +1,28 @@
-# Exercise: React Caffe Retro
+# Exercise: Caffe Retro – React Edition
 
-## Description
+Now it’s time to revisit the **Caffe Retro** exercise – but this time, you’ll build it using **React**.
 
-You are contacted by the advertising agency **SkissaMera**, who has produced a sketch of a website for a client – a café called **Caffe Retro**.
+👉 If you haven’t done the original version yet, or if you need a refresher, you can find the HTML/CSS version here:
+**[Original Caffe Retro – HTML/CSS version](https://github.com/Lexicon-LTU-2025/exercise-html-css-caffe-retro)**
 
-<figure><img src="assets/screenshot.png" alt="Sketch screenshot of the Caffe Retro website layout"></figure>
+## Goal
 
-## Sketch
+You are going to **recreate the same website** using **React**. The visual design and functionality should be the same, but now you’re expected to apply a **React mindset**:
 
-The sketch is provided as a video titled **"Caffe Retro sketch"**, showcasing a website divided into three main sections: **Hot**, **Juice**, and **Cozy**. Watch the video carefully — pause and review details as you build the site.
-
-You are expected to **imitate the sketch as closely as possible**.
-Do **not** use your own images or fonts. Use only the assets provided in the `assets` folder. The built-in CSS color `darkred` is a suitable main color for this exercise.
+- **Think in components**: split the UI into meaningful, reusable parts (e.g. `Nav`, `Section`, `Header`, etc).
+- **Use props** to pass data between components when needed.
+- Use semantic HTML inside your React components.
+- **Keep your code clean and organized** – folder structure matters.
+- **Reusability is key** – avoid duplicating similar markup across the app.
 
 ## Instructions
 
-- The website must have **three sections**: Hot, Juice, and Cozy.
-- Each section should **fill the entire viewport height**.
-- Each section should have a **header**, **text content**, and a **background image**, exactly as shown in the sketch.
-- The website must contain a **fixed top navigation menu** with links to the three sections.
-- All **background images must fully cover** their respective sections.
-- Use **semantic HTML elements** wherever possible (e.g. `<section>`, `<header>`, `<main>`, `<nav>`, `<footer>`). Avoid using `<div>` or `<span>` unless necessary for layout or styling.
-- The site must be **responsive**: it should adapt to smaller screens using stacking, font resizing, and other techniques shown in the sketch video.
-- The site must consider **basic accessibility** principles:
+The core **requirements remain the same** as in the original assignment. That means:
 
-  - Use proper heading levels in order (e.g. `<h1>` followed by `<h2>`, not jumping levels).
-  - Ensure all **links use semantic `<a>` tags**, even for internal navigation.
-  - All **images must have descriptive `alt` attributes**.
-  - Ensure **good contrast** between text and background for readability.
-  - Use **web-safe or embedded fonts** from the assets folder to maintain clarity and legibility.
+- Three full-screen sections: **Hot**, **Juice**, and **Cozy**.
+- A fixed top **navigation bar** linking to each section.
+- **Background images** that fully cover each section.
+- **Semantic HTML**, **responsive design**, and **basic accessibility** must be respected.
+- Use only assets provided in the `assets` folder – no custom fonts or images.
 
-
-All images, fonts, texts, and the sketch video are available in the **`assets`** folder. Your goal is to create a clean, accessible, and responsive version of the site that closely matches the provided sketch.
+But this time, it’s your job to **interpret those instructions through React**.
