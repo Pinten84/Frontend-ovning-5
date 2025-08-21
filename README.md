@@ -1,28 +1,12 @@
-# Exercise: Caffe Retro – React Edition
+# React + Vite
 
-Now it’s time to revisit the **Caffe Retro** exercise – but this time, you’ll build it using **React**.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-👉 If you haven’t done the original version yet, or if you need a refresher, you can find the HTML/CSS version here:
-**[Original Caffe Retro – HTML/CSS version](https://github.com/Lexicon-LTU-2025/exercise-html-css-caffe-retro)**
+Currently, two official plugins are available:
 
-## Goal
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-You are going to **recreate the same website** using **React**. The visual design and functionality should be the same, but now you’re expected to apply a **React mindset**:
+## Expanding the ESLint configuration
 
-- **Think in components**: split the UI into meaningful, reusable parts (e.g. `Nav`, `Section`, `Header`, etc).
-- **Use props** to pass data between components when needed.
-- Use semantic HTML inside your React components.
-- **Keep your code clean and organized** – folder structure matters.
-- **Reusability is key** – avoid duplicating similar markup across the app.
-
-## Instructions
-
-The core **requirements remain the same** as in the original assignment. That means:
-
-- Three full-screen sections: **Hot**, **Juice**, and **Cozy**.
-- A fixed top **navigation bar** linking to each section.
-- **Background images** that fully cover each section.
-- **Semantic HTML**, **responsive design**, and **basic accessibility** must be respected.
-- Use only assets provided in the `assets` folder – no custom fonts or images.
-
-But this time, it’s your job to **interpret those instructions through React**.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
